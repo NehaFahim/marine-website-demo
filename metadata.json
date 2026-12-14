@@ -1,0 +1,6 @@
+{
+  "name": "Sharjah Marine Science Research Centre",
+  "description": "Interactive bilingual exhibition kiosk and marine biodiversity experience for the Sharjah Marine Science Research Centre.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

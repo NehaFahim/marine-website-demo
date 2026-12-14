@@ -1,0 +1,542 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>التنوع البيولوجي البحري — مركز الشارقة لعلوم البحار والأبحاث</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0e00ec85a839db29===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#97CDF2',
+        'on-primary': '#00344B',
+        'primary-container': '#0A4F6E',
+        'on-primary-container': '#E4F3FF',
+        'secondary': '#4FDBC8',
+        'on-secondary': '#003731',
+        'secondary-container': '#005048',
+        'on-secondary-container': '#B4FFF1',
+        'tertiary': '#FFB5A1',
+        'on-tertiary': '#5F1602',
+        'tertiary-container': '#812F18',
+        'on-tertiary-container': '#FFDBD1',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#001522',
+        'on-background': '#E5F2FF',
+        'surface': '#001522',
+        'surface-dim': '#00101B',
+        'surface-bright': '#263C4B',
+        'surface-container-lowest': '#00101B',
+        'surface-container-low': '#061E2C',
+        'surface-container': '#0A2230',
+        'surface-container-high': '#162C3B',
+        'surface-container-highest': '#223746',
+        'on-surface': '#E5F2FF',
+        'on-surface-variant': '#B3C9DC',
+        'outline': '#7D93A5',
+        'outline-variant': '#344959',
+        'scrim': '#000A12',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-ar': ['60px', { lineHeight: '74px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-ar-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-ar': ['34px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-ar-mobile': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-ar': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-ar': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-ar-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-ar': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'touch-feedback': '120ms',
+        'portal-transition': '420ms',
+        'modal-enter': '320ms',
+        'modal-exit': '200ms',
+      },
+      transitionDelay: {
+        'touch-feedback': '0ms',
+        'portal-transition': '0ms',
+        'modal-enter': '0ms',
+        'modal-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'touch-feedback': 'cubic-bezier(0.2, 0, 0, 1)',
+        'portal-transition': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'modal-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'modal-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    dialog::backdrop { background-color: rgba(0, 10, 18, 0.78); }
+    [dir="rtl"] body, [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] p:not(.italic), [dir="rtl"] span:not(.material-symbols-outlined):not(.font-mono), [dir="rtl"] a {
+      font-family: 'Tajawal', 'Manrope', sans-serif;
+    }
+
+    @keyframes causticSway {
+      0%, 100% { transform: translateX(2%) skewX(6deg); opacity: 0.2; }
+      50% { transform: translateX(-2%) skewX(2deg); opacity: 0.34; }
+    }
+    @keyframes gentleFloat {
+      0%, 100% { transform: translate(-50%, -50%) translateY(0px); }
+      50% { transform: translate(-50%, -50%) translateY(-8px); }
+    }
+    @keyframes pulseRing {
+      0%, 100% { transform: scale(1); opacity: 0.75; }
+      50% { transform: scale(1.25); opacity: 0.15; }
+    }
+    .sun-ray { animation: causticSway 16s ease-in-out infinite; }
+    .species-float { transform: translate(-50%, -50%); animation: gentleFloat 6s ease-in-out infinite; }
+    .touch-beacon { animation: pulseRing 2.4s ease-in-out infinite; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sun-ray, .species-float, .touch-beacon { animation: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary overflow-x-hidden">
+  <div class="relative min-h-screen w-full flex flex-col bg-surface overflow-hidden">
+
+    <!-- Aquarium Header (Mirrored for RTL) -->
+    <header class="relative z-30 w-full px-6 py-4 lg:px-page-margin lg:py-5 flex flex-wrap items-center justify-between gap-4 bg-gradient-to-b from-surface via-surface/85 to-transparent">
+      <div class="flex items-center gap-4">
+        <!-- COMPONENT: button-with-icon -->
+        <a href="../home-ar/HomepageArabic.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-3 min-h-[56px] px-6 py-3 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-label hover:border-primary active:scale-95 transition-transform duration-touch-feedback ease-touch-feedback focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-primary" aria-hidden="true">home</span>
+          <span data-design-text-token="label-ar">الرئيسية</span>
+        </a>
+
+        <div class="flex flex-col">
+          <h1 class="font-headline text-headline-ar-mobile lg:text-headline-ar text-on-surface" data-design-text-token="headline-ar">
+            التنوع البيولوجي البحري
+          </h1>
+          <p class="font-body text-body-ar-md text-secondary flex items-center gap-2" data-design-text-token="body-ar-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">touch_app</span>
+            <span>المس أحد الكائنات البحرية لاكتشاف قصته</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Left in RTL: Progress, Reset, Language Switch -->
+      <div class="flex flex-wrap items-center gap-3">
+        <!-- COMPONENT: badge-numeric -->
+        <span id="progress-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-2.5 min-h-[52px] px-5 py-2.5 rounded-full bg-surface-container-high text-secondary border border-secondary/40">
+          <span class="material-symbols-outlined text-secondary" aria-hidden="true">explore</span>
+          <span id="progress-text" data-design-text-token="label-ar" class="font-label text-label-ar tabular-nums">0 / 9 كائنات مستكشفة</span>
+        </span>
+
+        <button id="reset-btn" type="button" class="inline-flex items-center justify-center gap-2 min-h-[52px] px-5 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant hover:border-tertiary hover:text-tertiary active:scale-95 transition-transform duration-touch-feedback">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">restart_alt</span>
+          <span class="font-label text-label-ar" data-design-text-token="label-ar">إعادة ضبط</span>
+        </button>
+
+        <div class="inline-flex items-center p-1.5 rounded-full bg-surface-container-low border border-outline-variant">
+          <button type="button" aria-pressed="true" class="min-h-[44px] px-5 py-2 rounded-full bg-primary text-on-primary font-label">
+            <span data-design-text-token="label-ar">العربية</span>
+          </button>
+          <a href="../biodiversity-en/BiodiversityEnglish.html" class="inline-flex items-center justify-center min-h-[44px] px-5 py-2 rounded-full text-on-surface hover:text-secondary font-label">
+            <span data-design-text-token="label-lg">English</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Full-Screen Underwater Aquarium Window -->
+    <main class="relative flex-1 w-full min-h-[780px] overflow-hidden">
+      <div class="absolute inset-0 pointer-events-none select-none" aria-hidden="true">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCRw8ZoV73ebEDKYxfDjBeV3cOYjoVqVUm72WsR6BqP4JCBn90nHT5scti_NA1y9JPnZScBpGdlRmiA0ysoLm5fFTFnx1B_FKgMHv5b-FN8gigi5kbxGJ5srkh7KoNgiW6MPErWgIxeBluySyf49yCpx5PPfWqR5O_EzCWbuAybAvhQHRzdL006qYJvSkMrQtd5S3QWVClW-EGHF26KsIX7-V4JXnIr0PIDlB7aQh_gXKXh4_MDTgFd_sIHeoMqk84" alt class="w-full h-full object-cover object-center" data-stitch-original-src="bd611fd08e41242d===../../images/aquarium_reef_panorama.jpg">
+        <div class="absolute inset-0 bg-gradient-to-b from-surface/40 via-transparent to-surface/70"></div>
+        <div class="sun-ray absolute -top-24 right-[20%] w-64 h-[120%] bg-gradient-to-b from-primary/20 via-secondary/10 to-transparent"></div>
+        <div class="sun-ray absolute -top-24 right-[62%] w-56 h-[120%] bg-gradient-to-b from-primary/15 via-secondary/5 to-transparent" style="animation-delay: 5s;"></div>
+      </div>
+
+      <!-- Depth Zone Indicators -->
+      <div class="hidden lg:flex absolute right-6 top-[16%] bottom-[12%] flex-col justify-between pointer-events-none z-10 text-on-surface-variant/75" aria-hidden="true">
+        <span class="font-label text-label-sm px-3 py-1 rounded-full bg-surface-container-lowest/70 border border-outline-variant/50" data-design-text-token="label-sm">0–10م شعاب مضيئة</span>
+        <span class="font-label text-label-sm px-3 py-1 rounded-full bg-surface-container-lowest/70 border border-outline-variant/50" data-design-text-token="label-sm">10–25م منحدر مرجاني</span>
+        <span class="font-label text-label-sm px-3 py-1 rounded-full bg-surface-container-lowest/70 border border-outline-variant/50" data-design-text-token="label-sm">25م+ قاع رملي</span>
+      </div>
+
+      <!-- Nine Interactive Marine Species Hotspots -->
+      <div id="species-stage" class="relative w-full h-full min-h-[780px] z-20"></div>
+    </main>
+
+    <!-- Species Information Modal (RTL) -->
+    <dialog id="species-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="modal-species-name" aria-describedby="modal-species-sci modal-species-desc" class="w-[92vw] max-w-5xl rounded-xl bg-surface-container-low text-on-surface border border-primary/40 p-0 overflow-hidden m-auto shadow-2xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12">
+        <div class="relative lg:col-span-5 min-h-[280px] lg:min-h-[540px] bg-surface-container-lowest">
+          <img id="modal-species-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBaBrcWJEcAkGfakfG6qkLGwkwBgigVBPM1Y5wvjLeA3x_wfwTuK8HW_69jSggojzcyZp_dCcEFJYDkcoQAdgmcaslufk7l5lxsKR1T3qtzyad9e87Q3__NKDjVqI3W8dHgg_tsQfnBJ8U_5dY8FvBNCbQEUyDuT-nAyCfkzOMngJZPWQ2XJkkV6PiF8Ayq0jzCVc85-SiyaedlLXLA7mMrX2ZB1JyOMGJ-VL7tUooaA5HveO_kdh2KwJw1lgbX" alt class="w-full h-full object-cover" data-stitch-original-src="31fb550a5923328c===../../images/species_green_turtle.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-surface-container-low via-transparent to-transparent"></div>
+          <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container-lowest/90 border border-outline-variant text-on-surface-variant">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">محتوى تجريبي قيد الاعتماد</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 p-6 lg:p-8 flex flex-col justify-between gap-6">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-4">
+              <div>
+                <span id="modal-conservation-pill" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-tertiary-container text-on-tertiary-container font-label text-label-sm mb-2" data-design-text-token="label-sm">مهددة بالانقراض</span>
+                <h2 id="modal-species-name" data-design-text-token="headline-ar" class="font-headline text-headline-ar-mobile lg:text-headline-ar text-on-surface">السلحفاة البحرية الخضراء</h2>
+                <p id="modal-species-sci" dir="ltr" data-design-text-token="body-md" class="font-body text-body-md text-secondary italic text-right">Chelonia mydas</p>
+              </div>
+              <button id="modal-close-btn" type="button" aria-label="إغلاق نافذة الكائن" class="inline-flex items-center justify-center w-14 h-14 rounded-full bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary active:scale-95 transition-transform duration-touch-feedback shrink-0">
+                <span class="material-symbols-outlined">close</span>
+              </button>
+            </div>
+
+            <p id="modal-species-desc" data-design-text-token="body-ar-md" class="font-body text-body-ar-md text-on-surface-variant mb-5 text-pretty"></p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              <div class="p-4 rounded-lg bg-surface-container border border-outline-variant">
+                <div class="flex items-center gap-2 text-primary mb-1">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">waves</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">الموطن</span>
+                </div>
+                <p id="modal-habitat" class="font-body text-body-ar-md text-on-surface" data-design-text-token="body-ar-md"></p>
+              </div>
+              <div class="p-4 rounded-lg bg-surface-container border border-outline-variant">
+                <div class="flex items-center gap-2 text-secondary mb-1">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">eco</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">الغذاء</span>
+                </div>
+                <p id="modal-diet" class="font-body text-body-ar-md text-on-surface" data-design-text-token="body-ar-md"></p>
+              </div>
+              <div class="p-4 rounded-lg bg-surface-container border border-outline-variant">
+                <div class="flex items-center gap-2 text-tertiary mb-1">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">shield</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">حالة الحفظ</span>
+                </div>
+                <p id="modal-conservation" class="font-body text-body-ar-md text-on-surface" data-design-text-token="body-ar-md"></p>
+              </div>
+              <div class="p-4 rounded-lg bg-surface-container border border-outline-variant">
+                <div class="flex items-center gap-2 text-primary mb-1">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">معلومة شيقة</span>
+                </div>
+                <p id="modal-fact" class="font-body text-body-ar-md text-on-surface" data-design-text-token="body-ar-md"></p>
+              </div>
+            </div>
+          </div>
+
+          <footer class="flex items-center justify-between gap-4 pt-5 border-t border-outline-variant">
+            <button id="modal-prev-btn" type="button" class="inline-flex items-center gap-2 min-h-[56px] px-6 py-3 rounded-full bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary active:scale-95 transition-transform duration-touch-feedback">
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              <span class="font-label text-label-ar" data-design-text-token="label-ar">الكائن السابق</span>
+            </button>
+            <button id="modal-next-btn" type="button" class="inline-flex items-center gap-2 min-h-[56px] px-6 py-3 rounded-full bg-primary text-on-primary hover:bg-secondary active:scale-95 transition-transform duration-touch-feedback">
+              <span class="font-label text-label-ar" data-design-text-token="label-ar">الكائن التالي</span>
+              <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+            </button>
+          </footer>
+        </div>
+      </div>
+    </dialog>
+  </div>
+
+  <script data-stitch-original-script="31fb550a5923328c===../../images/species_green_turtle.jpg|||08991222d8259eeb===../../images/species_arabian_angelfish.jpg|||fda5f00a9c1f0e8a===../../images/species_hawksbill_turtle.jpg|||9880edaeaf3ef819===../../images/species_clownfish.jpg|||8daae57f060c20b7===../../images/species_seahorse.jpg|||48aba23fba4ef6a5===../../images/species_lionfish.jpg|||b72aae1e0ba41cce===../../images/species_octopus.jpg|||7b6be5764289eed3===../../images/species_ribbontail_ray.jpg|||6607c739ce4bbd38===../../images/species_carpet_shark.jpg">
+    var SPECIES_DATA_AR = [
+      {
+        id: "green-sea-turtle",
+        name: "السلحفاة البحرية الخضراء",
+        scientific: "Chelonia mydas",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBaBrcWJEcAkGfakfG6qkLGwkwBgigVBPM1Y5wvjLeA3x_wfwTuK8HW_69jSggojzcyZp_dCcEFJYDkcoQAdgmcaslufk7l5lxsKR1T3qtzyad9e87Q3__NKDjVqI3W8dHgg_tsQfnBJ8U_5dY8FvBNCbQEUyDuT-nAyCfkzOMngJZPWQ2XJkkV6PiF8Ayq0jzCVc85-SiyaedlLXLA7mMrX2ZB1JyOMGJ-VL7tUooaA5HveO_kdh2KwJw1lgbX",
+        top: "22%",
+        left: "84%",
+        delay: "0s",
+        status: "مهددة بالانقراض",
+        description: "تُعد من أكبر السلاحف البحرية في الخليج العربي، وسُمّيت بهذا الاسم نسبة إلى لون أنسجتها الدهنية الخضراء وليس لون صدفتها.",
+        habitat: "المياه الساحلية الضحلة ومروج الأعشاب البحرية والشعاب المرجانية.",
+        diet: "تعتمد البالغات على الأعشاب البحرية والطحالب بشكل رئيسي.",
+        conservation: "محمية في مياه دولة الإمارات العربية المتحدة مع مراقبة مستمرة لمواقع تعشيشها.",
+        fact: "يمكنها حبس أنفاسها تحت الماء لمدة تصل إلى خمس ساعات أثناء الراحة."
+      },
+      {
+        id: "arabian-angelfish",
+        name: "سمكة الملاك العربية",
+        scientific: "Pomacanthus asfur",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDTrIo52BESxf2OYC-txiG_R3bS7j7tLpV9hmt3_kkoKm1OE2-kqLiDy-R98DbFQ-aks1M66QY4h8CDf7OzIVY76tmeom0vDdF7lpQoSgg_X1zJKlxRtRz0DbAwPBWfhVacVyYPvTY8Uf-3K0taaBycDkEY52MNuleBplMUK9jGigzT7c0wxARlFJDXW9GhRENJ0ZK-tca9T8fYlDy85qWryjr-PvlCEHn8EH2P3JSLqPdgbMf-Ehnxrz3HEVq0OoEosu4",
+        top: "20%",
+        left: "52%",
+        delay: "1.1s",
+        status: "غير مهددة",
+        description: "سمكة شعاب مرجانية مميزة متوطنة في شبه الجزيرة العربية، تتألق بلونها الأزرق الداكن وشريطها الأصفر الهلالي.",
+        habitat: "الشعاب المرجانية الغنية والمنحدرات الصخرية في البحار الدافئة.",
+        diet: "الإسفنجيات والغلاليات واللافقاريات الصغيرة في الشعاب.",
+        conservation: "مستقرة في البيئات المرجانية الصحية وتتأثر بتدهور الشعاب.",
+        fact: "تظهر الصغار بخطوط زرقاء لامعة تتبدل تماماً عند بلوغها."
+      },
+      {
+        id: "hawksbill-sea-turtle",
+        name: "سلحفاة منقار الصقر",
+        scientific: "Eretmochelys imbricata",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrBl4pOUZ6YunTMTDIMmCEDDGnDUl7ih4SR_erflGJXR6bqMso8iC9riT2ydP4dPu7Jj7HArmMghdlj9w-xZRbVOWGGjd08UlWNrXd-mqbTZBOtzykjZyWB1RDicv4g0eHKvb-Wy8jz5puuobv-w4QlNIvjNDasOAoH-NlRKweZ6l052z1Z58hPS_RpRvzRhY2PuBiB5dXeN2NCl2hu3gZtvDNeOe345zdUgzaCCu8IdgfXo5nhjtn1IJyV73sVSQ1bJTg",
+        top: "24%",
+        left: "20%",
+        delay: "2.2s",
+        status: "مهددة بشدة بالانقراض",
+        description: "سلحفاة بحرية رشيقة تتميز بمنقارها المدبب المشابه لمنقار الصقر، مما يساعدها على الوصول إلى شقوق المرجان.",
+        habitat: "الشعاب المرجانية الصحية والبحيرات الساحلية والجزر.",
+        diet: "تتغذى بشكل متخصص على الإسفنج المرجاني وشقائق النعمان.",
+        conservation: "مهددة بشدة عالمياً؛ وتحتضن جزر الإمارات مواقع تعشيش حيوية لها.",
+        fact: "يساعد تغذيها على الإسفنج في الحفاظ على توازن نمو الشعاب المرجانية."
+      },
+      {
+        id: "clownfish",
+        name: "سمكة المهرج",
+        scientific: "Amphiprion clarkii",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrDcQI6fy2CHhoykMzT4jCGYMff-LOTianyP9Q8AY5W6IcmnuKlkc2p-pkXugvXmfCvAyUQf0P-sz27OcLhmEytQKNsxHGdKIWgTCBFQNQKWYKnLavW4nygu8hSnBHOYwvGwg8Kc2xepq1kvI-n3eqsPjtV81odK2W86-P9uU_HgKJlccMSCnspQ6s-6R03ixt04FV_W23vzFKIAPyQJFmIQlETY1lf93ssBSxly0ifePLkyr6xmqxhAxetK",
+        top: "49%",
+        left: "74%",
+        delay: "0.7s",
+        status: "غير مهددة",
+        description: "سمكة مرجانية زاهية الألوان تشتهر بعلاقتها التكافلية الآمنة بين لوامس شقائق النعمان اللاسعة.",
+        habitat: "الشعاب المرجانية الدافئة والبحيرات المحمية بجانب شقائق النعمان.",
+        diet: "العوالق الحيوانية والقشريات الدقيقة والطحالب.",
+        conservation: "تزدهر في المواطن التي تحافظ على سلامة المرجان وشقائق النعمان.",
+        fact: "تحميها طبقة مخاطية خاصة من لسعات شقائق النعمان التي تسكنها."
+      },
+      {
+        id: "seahorse",
+        name: "فرس البحر",
+        scientific: "Hippocampus kuda",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrCFNDZ7-BnHs4TjwaHITZ2pwvQZUUrpnZ8gNVyr39TTGnCCY32JvXddI8tac4ov9TScg486rlJdRVtSTxY6ZcTsA5Oute02f3Ae-qe6Bv8lffWV2uEYzmNZhW3LqMfVcT3nGcfvo2gHHYCXg0GwoMlzuy37g_ba9SuthHIBv_6yKjUYrHtkRjMzLlLH4sLuaWB_XjTVHN4bu_3oTp2eDjC2xW6EuviST_EwjlLJ7O6aQ4QgA-zf8rwsRdU",
+        top: "46%",
+        left: "44%",
+        delay: "1.8s",
+        status: "معرضة للخطر",
+        description: "سمكة فريدة تسبح بشكل عمودي وتتشبث بأوراق الأعشاب البحرية بواسطة ذيلها المرن.",
+        habitat: "مروج الأعشاب البحرية وأشجار القرم والمياه الساحلية الهادئة.",
+        diet: "الروبيان الدقيق والعوالق التي يمتصها عبر خطمه الأنبوبي.",
+        conservation: "معرضة للخطر بسبب فقدان الموائل الساحلية؛ وتدعم استعادة الأعشاب بقاءها.",
+        fact: "يحمل ذكر فرس البحر البيض المخصب في جراب خاص حتى يفقس."
+      },
+      {
+        id: "lionfish",
+        name: "سمكة الأسد",
+        scientific: "Pterois miles",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrAzFUMqCotw2BJfVC_JMtwrdryIRyT5F3pIdGqh6hNeZT6pXvbMLcMWtHdm6P8uVCxGnZfCEX5fGmvUI8l5cqsFYuaqvO8auNOOrZYUkfNUcn9uhISyiqoGOFe2jAAMutBn-Y62YBjVj0pmgvC0-dSMGfdZBwooHnf0WJq_EmubjWAP1AmnBTHXnGq1q1GH9p8AJUPGrEgKfZdQkDlNgC4rlrcWvaOHLnkoxWeol65am3tzi8wGe24skEM",
+        top: "50%",
+        left: "16%",
+        delay: "2.9s",
+        status: "غير مهددة",
+        description: "سمكة مفترسة مهيبة تتميز بخطوطها الكستنائية والبيضاء وزعانفها الشوكية السامة المروحية.",
+        habitat: "نتوءات الشعاب المرجانية والكهوف والمنحدرات الصخرية.",
+        diet: "الأسماك الصغيرة والقشريات عند الغسق والفجر.",
+        conservation: "متوطنة في المحيط الهندي والبحر الأحمر وتؤدي دوراً طبيعياً في الشعاب.",
+        fact: "تستخدم زعانفها الصدرية العريضة لمحاصرة الفريسة قبل الانقضاض عليها."
+      },
+      {
+        id: "common-octopus",
+        name: "الأخطبوط الشائع",
+        scientific: "Octopus vulgaris",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrA7YdA9vZXA10ZjfZjlxz94gvHlleumjLndbj9BrL-FSciH1Q31jUnSJwZK42tSHibJJGLGzbeWLCrGDrQrD60qlS82V5YxtrpH55GqYTAwq3PZf1U8SS2dSWxoZzcv3tCYgQoMQCIutgnnbHWybd9m01FwYaWEVvDe5WGLaIMzzPxSNbl0cbB7zBY010eX5QLA2twi4II4PUABPhIT1Xrz2o6M5ju7DU-n7fYbTsepo9_XhlOe8v4Diw",
+        top: "74%",
+        left: "82%",
+        delay: "1.4s",
+        status: "غير مهددة",
+        description: "كائن بحري فائق الذكاء يمتلك قدرة مذهلة على التمويه الفوري بتغيير لونه وملمس جلده.",
+        habitat: "الشقوق الصخرية والكهوف الصغيرة في الشعاب المرجانية.",
+        diet: "السرطانات والرخويات والأسماك القاعية الصغيرة.",
+        conservation: "نوع متكيف يزدهر في النظم الساحلية النظيفة والغنية بالغذاء.",
+        fact: "يمتلك الأخطبوط ثلاثة قلوب ودماً أزرق غنياً بالنحاس."
+      },
+      {
+        id: "blue-spotted-ray",
+        name: "سمكة الراي ذات البقع الزرقاء",
+        scientific: "Taeniura lymma",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrD1a_IALEbX44DJ9thaTqYeUtsChna2Ifa1TYFRiokiVcutpi7Cjo7cBz3M3lVHlae81fqNl5nT9SA7x0BjwLXc1K5Si68nFryq8-lVPSX-Bw7znzl50gGlQIxxyjeAjMkYqovhDH3N1RSu2Oz1go2rtcTGXWh2mOLPZCHs_UXQjK_8qXjnf_1-pt15LtZIYQ1pj028ISQEzT8WhUBQVJjfD3gn2JlzwjQFvA9OMftMUA6l4ed0KJUPhJ7WqaX4cQ",
+        top: "76%",
+        left: "51%",
+        delay: "0.4s",
+        status: "قريبة من التهديد",
+        description: "سمكة قاعية رشيقة تنساب فوق الرمال، وتزدان ببقع زرقاء كهربائية لامعة على جسمها الذهبي.",
+        habitat: "القيعان الرملية المجاورة للشعاب المرجانية والبحيرات الضحلة.",
+        diet: "الرخويات والديدان والروبيان المدفونة في الرمال.",
+        conservation: "قريبة من التهديد وتعتمد على سلامة الممرات الرملية والمرجانية.",
+        fact: "تستخدم مستقبلات كهربائية حول فمها لاكتشاف الفرائس المختبئة تحت الرمل."
+      },
+      {
+        id: "arabian-carpet-shark",
+        name: "قرش السجاد العربي",
+        scientific: "Chiloscyllium arabicum",
+        image: "https://lh3.googleusercontent.com/aida/ALJJyrA-wPiCBdSKcANp-JQSSEQe_PtbSMjk587ibHWpitlWAbHkpSHRw-MS5m2JPgGo4R4OQlJVxr7z4V-lLghKq5lve_kWSGLbJakU1z87gpce0q5Vz6E_5r-zAaoEcuNv7QqS1HPEkOEVLxLs-gNs5LLs5m29CPLksUlOiDIFvQ4NbfmBnInm0BjNUpb13xj5c8FWUv0OF9-aJ49raJR8qZpvFERCpKYk8z8H4rOaJ0vsf7d3W69VqDzPmPrnB9vB",
+        top: "75%",
+        left: "21%",
+        delay: "2.5s",
+        status: "قريب من التهديد",
+        description: "قرش ليلي مسالم متوطن في الخليج العربي، يستريح بهدوء تحت الحواف المرجانية خلال النهار.",
+        habitat: "الشعاب المرجانية الضحلة والقيعان الصخرية ومسطحات الأعشاب.",
+        diet: "القشريات القاعية والرخويات والأسماك الصغيرة.",
+        conservation: "قريب من التهديد إقليمياً ويخضع لدراسات حماية التنوع السمكي في الخليج.",
+        fact: "يمكنه ضخ الماء عبر خياشيمه أثناء سكونه التام على القاع دون الحاجة للسباحة."
+      }
+    ];
+
+    var exploredIds = new Set();
+    try {
+      var saved = sessionStorage.getItem('smsrc_explored_ar');
+      if (saved) JSON.parse(saved).forEach(function (id) { exploredIds.add(id); });
+    } catch (e) {}
+
+    var stage = document.getElementById('species-stage');
+    var progressText = document.getElementById('progress-text');
+    var modal = document.getElementById('species-modal');
+    var currentIndex = 0;
+
+    function saveProgress() {
+      try {
+        sessionStorage.setItem('smsrc_explored_ar', JSON.stringify(Array.from(exploredIds)));
+      } catch (e) {}
+    }
+
+    function updateProgressUI() {
+      progressText.textContent = exploredIds.size + ' / ' + SPECIES_DATA_AR.length + ' كائنات مستكشفة';
+      document.querySelectorAll('[data-species-id]').forEach(function (btn) {
+        var id = btn.getAttribute('data-species-id');
+        var check = btn.querySelector('.explored-check');
+        var ring = btn.querySelector('.species-ring');
+        if (exploredIds.has(id)) {
+          if (check) check.hidden = false;
+          if (ring) {
+            ring.classList.remove('border-secondary/80');
+            ring.classList.add('border-primary');
+          }
+        } else {
+          if (check) check.hidden = true;
+          if (ring) {
+            ring.classList.add('border-secondary/80');
+            ring.classList.remove('border-primary');
+          }
+        }
+      });
+    }
+
+    function renderHotspots() {
+      stage.innerHTML = '';
+      SPECIES_DATA_AR.forEach(function (sp, idx) {
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.setAttribute('data-species-id', sp.id);
+        btn.setAttribute('aria-label', 'اكتشف ' + sp.name);
+        btn.style.top = sp.top;
+        btn.style.left = sp.left;
+        btn.style.animationDelay = sp.delay;
+        btn.className = 'species-float absolute group flex flex-col items-center gap-2 p-2 rounded-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-secondary active:scale-95 transition-transform duration-touch-feedback';
+
+        btn.innerHTML =
+          '<div class="relative">' +
+            '<span class="touch-beacon absolute -inset-2 rounded-full border-2 border-secondary/60 pointer-events-none"></span>' +
+            '<div class="species-ring relative w-28 h-28 lg:w-36 lg:h-36 rounded-full overflow-hidden border-2 border-secondary/80 bg-surface-container shadow-lg">' +
+              '<img src="' + sp.image + '" alt="' + sp.name + '" class="w-full h-full object-cover transition-transform duration-portal-transition group-hover:scale-105">' +
+            '</div>' +
+            '<span class="explored-check absolute -top-1 -left-1 w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center border-2 border-surface" hidden>' +
+              '<span class="material-symbols-outlined text-body-md" aria-hidden="true">check</span>' +
+            '</span>' +
+          '</div>' +
+          '<span class="px-4 py-1.5 rounded-full bg-surface-container-low/95 border border-outline-variant text-on-surface font-label text-label-sm whitespace-nowrap">' +
+            sp.name +
+          '</span>';
+
+        btn.addEventListener('click', function () {
+          openSpeciesModal(idx);
+        });
+        stage.appendChild(btn);
+      });
+      updateProgressUI();
+    }
+
+    function openSpeciesModal(idx) {
+      currentIndex = (idx + SPECIES_DATA_AR.length) % SPECIES_DATA_AR.length;
+      var sp = SPECIES_DATA_AR[currentIndex];
+      exploredIds.add(sp.id);
+      saveProgress();
+      updateProgressUI();
+
+      document.getElementById('modal-species-img').src = sp.image;
+      document.getElementById('modal-species-img').alt = sp.name;
+      document.getElementById('modal-species-name').textContent = sp.name;
+      document.getElementById('modal-species-sci').textContent = sp.scientific;
+      document.getElementById('modal-conservation-pill').textContent = sp.status;
+      document.getElementById('modal-species-desc').textContent = sp.description;
+      document.getElementById('modal-habitat').textContent = sp.habitat;
+      document.getElementById('modal-diet').textContent = sp.diet;
+      document.getElementById('modal-conservation').textContent = sp.conservation;
+      document.getElementById('modal-fact').textContent = sp.fact;
+
+      if (!modal.open) {
+        modal.showModal();
+      }
+    }
+
+    document.getElementById('modal-close-btn').addEventListener('click', function () {
+      modal.close();
+    });
+    document.getElementById('modal-prev-btn').addEventListener('click', function () {
+      openSpeciesModal(currentIndex - 1);
+    });
+    document.getElementById('modal-next-btn').addEventListener('click', function () {
+      openSpeciesModal(currentIndex + 1);
+    });
+    document.getElementById('reset-btn').addEventListener('click', function () {
+      exploredIds.clear();
+      saveProgress();
+      updateProgressUI();
+    });
+    modal.addEventListener('click', function (e) {
+      if (e.target === modal) modal.close();
+    });
+
+    renderHotspots();
+  </script>
+
+
+</body></html>

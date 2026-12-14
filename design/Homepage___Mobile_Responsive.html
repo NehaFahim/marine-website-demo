@@ -1,0 +1,208 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharjah Marine Science Research Centre — Mobile Experience</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="0e00ec85a839db29===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#97CDF2',
+        'on-primary': '#00344B',
+        'primary-container': '#0A4F6E',
+        'on-primary-container': '#E4F3FF',
+        'secondary': '#4FDBC8',
+        'on-secondary': '#003731',
+        'secondary-container': '#005048',
+        'on-secondary-container': '#B4FFF1',
+        'tertiary': '#FFB5A1',
+        'on-tertiary': '#5F1602',
+        'tertiary-container': '#812F18',
+        'on-tertiary-container': '#FFDBD1',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'background': '#001522',
+        'on-background': '#E5F2FF',
+        'surface': '#001522',
+        'surface-dim': '#00101B',
+        'surface-bright': '#263C4B',
+        'surface-container-lowest': '#00101B',
+        'surface-container-low': '#061E2C',
+        'surface-container': '#0A2230',
+        'surface-container-high': '#162C3B',
+        'surface-container-highest': '#223746',
+        'on-surface': '#E5F2FF',
+        'on-surface-variant': '#B3C9DC',
+        'outline': '#7D93A5',
+        'outline-variant': '#344959',
+        'scrim': '#000A12',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-ar': ['60px', { lineHeight: '74px', letterSpacing: '0px', fontWeight: '700' }],
+        'display-ar-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-ar': ['34px', { lineHeight: '46px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-ar-mobile': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-ar': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-ar': ['20px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-ar-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-ar': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'touch-feedback': '120ms',
+        'portal-transition': '420ms',
+        'modal-enter': '320ms',
+        'modal-exit': '200ms',
+      },
+      transitionDelay: {
+        'touch-feedback': '0ms',
+        'portal-transition': '0ms',
+        'modal-enter': '0ms',
+        'modal-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'touch-feedback': 'cubic-bezier(0.2, 0, 0, 1)',
+        'portal-transition': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'modal-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'modal-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Tajawal:wght@400;500;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased overflow-x-hidden">
+  <div class="relative min-h-screen w-full flex flex-col justify-between bg-surface">
+
+    <!-- Underwater Background -->
+    <div class="absolute inset-0 pointer-events-none select-none" aria-hidden="true">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAAy7iEFWfYUiveD_leCKmKqCjoyHaLoPrcsHdpFVroJ3AWgRouZeBhWP_2OD2EjcLHb1H1jt9-OAke4na10x0LtrF-MIwJw4CjW4NwJ8OeK8NWwrWwuRyRpUP26uIlLCz-_8Yv39sJ2_glDqenp33Zj9R7dS-9whnOI6POidI0YgWyG8idUksoK2jdbvksVUNGOiN7IBkhAWf41snybaSywYSUC7MFPCvXbv1D8Qp2SwwuduHPMfv2O35QFPIj_Q" alt class="w-full h-full object-cover object-center opacity-70" data-stitch-original-src="58eb1ab677b7d21d===../../images/homepage_underwater_bg.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-surface/90 via-surface/55 to-surface"></div>
+    </div>
+
+    <!-- Compact Mobile Header -->
+    <header class="relative z-20 w-full px-4 py-4 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-lg bg-surface-container-low border border-outline-variant flex items-center justify-center text-primary shrink-0">
+          <span class="material-symbols-outlined" aria-hidden="true">water_lux</span>
+        </div>
+        <span class="font-headline text-title-md text-on-surface leading-tight" data-design-text-token="title-md">SMSRC Exhibition</span>
+      </div>
+
+      <div class="inline-flex items-center p-1 rounded-full bg-surface-container-low border border-outline-variant">
+        <button type="button" class="min-h-10 px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-sm">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">EN</span>
+        </button>
+        <a href="../home-ar/HomepageArabic.html" class="min-h-10 px-3.5 py-1.5 rounded-full text-on-surface font-label text-label-sm flex items-center">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">عربي</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Mobile Hero & Stacked Portals -->
+    <main class="relative z-20 flex-1 w-full px-4 py-3 flex flex-col gap-5">
+      <section class="flex flex-col gap-2.5">
+        <div class="inline-flex items-center gap-2 self-start px-3.5 py-1.5 rounded-full bg-surface-container-low border border-secondary/40">
+          <span class="w-2 h-2 rounded-full bg-secondary"></span>
+          <span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Touch to Explore</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+          Discover the Wonders Beneath the Waves
+        </h1>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Explore marine biodiversity, discover scientific research, and experience the world beneath our oceans.
+        </p>
+      </section>
+
+      <section class="flex flex-col gap-4">
+        <a href="../biodiversity-mobile/BiodiversityMobile.html" class="relative min-h-[210px] rounded-xl overflow-hidden bg-surface-container border-2 border-secondary/70 flex flex-col justify-end p-5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvYxAOUhV_vXSKRSPzTkx6kVYxl34aGrLveOwN2MsmSo3Dq0ByFRPsa8nmejUli5C4_moRrgrYibPAbbkUsVHAEXHBAOA79UoQAuZtb1LEceQu26iThBPniEo5N-9lVxn2VEbEOXDE-f3gBD_kYg4adoNzLoUkPUaFyO5YSJc90capWZBrTHOidY6dMzaq5JIGKIIwArPra2cbJLMoWZZmN57VgCXJ8F_5N2onIktSVVwzIMsnA6qswvhQmQ" alt="Green Sea Turtle" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="d912cc4c256cf415===../../images/portal_biodiversity.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/85 to-surface/20"></div>
+          <div class="relative z-10 flex flex-col gap-1">
+            <span class="font-mono text-label-sm text-secondary tabular-nums" data-design-text-token="label-sm">01 • Interactive Aquarium</span>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Marine Biodiversity</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Discover the incredible species beneath our waters.</p>
+          </div>
+        </a>
+
+        <a href="#lab" class="relative min-h-[150px] rounded-xl overflow-hidden bg-surface-container border border-outline-variant flex flex-col justify-end p-5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGGHpW0kFWwtryHrjcYXe1AXuOdLqUwCZmxHxKyRI4rQFT3cw3evcN4KrVEFJy55cf89x9KHPtJ0voKeQ9OXh7YAVu92aEGW3JqvkLtdejLGNmeC0cQHswuUwyvK4_J8v7Do8MOkjKIl8vSwxLJ_CUcnZL4dOm3E3L0HJ_tGMChkipXs_0kzAeu7GecXOhYT2luLucG1w3aRweIo8lEeTj3URR8oYmcMfAQB_mbI1QdWG3" alt="Marine Lab" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="6ed9d20fa11f815c===../../images/portal_lab.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/65 to-transparent"></div>
+          <div class="relative z-10 flex flex-col gap-0.5">
+            <span class="font-mono text-label-sm text-primary tabular-nums" data-design-text-token="label-sm">02</span>
+            <h2 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Stories from Our Lab</h2>
+          </div>
+        </a>
+
+        <a href="#coral" class="relative min-h-[150px] rounded-xl overflow-hidden bg-surface-container border border-outline-variant flex flex-col justify-end p-5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgisySrlRfIQfH6HqDn-dDsyON310jo5SCfiy4pb0I_KrDiPc5Sm6_fZyucvSoBqfQckg74B7FHwEFLW7F34bi-_lnbGVB_T3Xk86WWhHkGDJGLt4Qx2yccRnvICpEvfVOonwOa-AqArGnsJHlGlqWXNlge1O3a-3IH_LblL5Hw8hDK8EYNGqLdwl5TUXzxM8qSuJPK623nGGcJU0zR08rGOGLRgklsmYVFoiRBSvDL1Hm3x0" alt="Coral Reef" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="c86333790a8383f1===../../images/portal_coral.jpg">
+          <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/65 to-transparent"></div>
+          <div class="relative z-10 flex flex-col gap-0.5">
+            <span class="font-mono text-label-sm text-tertiary tabular-nums" data-design-text-token="label-sm">03</span>
+            <h2 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Coral Story</h2>
+          </div>
+        </a>
+      </section>
+    </main>
+
+    <!-- Mobile Secondary Actions -->
+    <div class="relative z-20 w-full px-4 py-5 flex items-center gap-3">
+      <a href="#about" class="flex-1 inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-2.5 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-label">
+        <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">info</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">About</span>
+      </a>
+      <a href="#survey" class="flex-1 inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-2.5 rounded-full bg-surface-container-high text-on-surface border border-outline-variant font-label">
+        <span class="material-symbols-outlined text-secondary text-title-md" aria-hidden="true">rate_review</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Survey</span>
+      </a>
+    </div>
+
+  </div>
+
+
+</body></html>

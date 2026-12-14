@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Arabian Carpet Shark resting on seabed">
+  <defs>
+    <radialGradient id="bg-shark" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#0D647D"/>
+      <stop offset="60%" stop-color="#052C3F"/>
+      <stop offset="100%" stop-color="#00111C"/>
+    </radialGradient>
+    <linearGradient id="shark-skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C8B48E"/>
+      <stop offset="55%" stop-color="#8A7654"/>
+      <stop offset="100%" stop-color="#57472F"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg-shark)"/>
+  <!-- Dorsal & Pectoral Fins -->
+  <path d="M245,255 L285,185 L318,248 Z" fill="#7C6847" stroke="#E1CFA9" stroke-width="2" stroke-opacity="0.35"/>
+  <path d="M168,288 L195,232 L222,276 Z" fill="#7C6847"/>
+  <!-- Tail & Elongated Body -->
+  <path d="M88,320 C128,285 182,272 252,256 C332,238 432,248 492,292 C505,305 495,326 465,335 C382,356 262,345 178,342 C135,342 108,358 88,320 Z" fill="url(#shark-skin)" stroke="#E4D4B4" stroke-width="2" stroke-opacity="0.45"/>
+  <!-- Saddle Bands & Spots -->
+  <g fill="#4E3F29" fill-opacity="0.65">
+    <path d="M352,252 Q368,290 356,338 L385,336 Q392,292 380,256 Z"/>
+    <path d="M272,256 Q285,295 276,342 L305,342 Q312,296 298,255 Z"/>
+    <path d="M192,275 Q202,305 196,342 L222,342 Q228,306 218,270 Z"/>
+  </g>
+  <path d="M355,328 C332,375 305,402 285,392 C282,368 308,338 332,320 Z" fill="#8E7956" stroke="#E4D4B4" stroke-width="2" stroke-opacity="0.4"/>
+  <circle cx="448" cy="292" r="7" fill="#12181E"/>
+  <circle cx="450" cy="290" r="2.2" fill="#E5F2FF"/>
+</svg>

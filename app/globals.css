@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #97CDF2;
+  --color-on-primary: #00344B;
+  --color-primary-container: #0A4F6E;
+  --color-on-primary-container: #E4F3FF;
+  --color-secondary: #4FDBC8;
+  --color-on-secondary: #003731;
+  --color-secondary-container: #005048;
+  --color-on-secondary-container: #B4FFF1;
+  --color-tertiary: #FFB5A1;
+  --color-on-tertiary: #5F1602;
+  --color-tertiary-container: #812F18;
+  --color-on-tertiary-container: #FFDBD1;
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-background: #001522;
+  --color-on-background: #E5F2FF;
+  --color-surface: #001522;
+  --color-surface-dim: #00101B;
+  --color-surface-bright: #263C4B;
+  --color-surface-container-lowest: #00101B;
+  --color-surface-container-low: #061E2C;
+  --color-surface-container: #0A2230;
+  --color-surface-container-high: #162C3B;
+  --color-surface-container-highest: #223746;
+  --color-on-surface: #E5F2FF;
+  --color-on-surface-variant: #B3C9DC;
+  --color-outline: #7D93A5;
+  --color-outline-variant: #344959;
+  --color-scrim: #000A12;
+
+  --font-display: var(--font-manrope), var(--font-tajawal), sans-serif;
+  --font-headline: var(--font-manrope), var(--font-tajawal), sans-serif;
+  --font-title: var(--font-manrope), var(--font-tajawal), sans-serif;
+  --font-body: var(--font-manrope), var(--font-tajawal), sans-serif;
+  --font-label: var(--font-manrope), var(--font-tajawal), sans-serif;
+  --font-mono: var(--font-source-code-pro), monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+[dir="rtl"] body,
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] p:not(.italic),
+[dir="rtl"] span:not(.font-mono),
+[dir="rtl"] a,
+[dir="rtl"] button {
+  font-family: var(--font-tajawal), var(--font-manrope), sans-serif;
+}
+
+@keyframes causticSway {
+  0%, 100% {
+    transform: translateX(-2%) skewX(-8deg);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translateX(3%) skewX(-4deg);
+    opacity: 0.36;
+  }
+}
+
+@keyframes causticSwayRtl {
+  0%, 100% {
+    transform: translateX(2%) skewX(8deg);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translateX(-3%) skewX(4deg);
+    opacity: 0.36;
+  }
+}
+
+@keyframes bubbleRise {
+  0% {
+    transform: translateY(0) scale(0.9);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  80% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(-420px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes fishGlide {
+  0% {
+    transform: translateX(-120px) translateY(0px);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.28;
+  }
+  85% {
+    opacity: 0.28;
+  }
+  100% {
+    transform: translateX(1980px) translateY(-28px);
+    opacity: 0;
+  }
+}
+
+@keyframes fishGlideRtl {
+  0% {
+    transform: translateX(120px) translateY(0px) scaleX(-1);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.28;
+  }
+  85% {
+    opacity: 0.28;
+  }
+  100% {
+    transform: translateX(-1980px) translateY(-28px) scaleX(-1);
+    opacity: 0;
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translate(-50%, -50%) translateY(0px);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-8px);
+  }
+}
+
+@keyframes pulseRing {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.22);
+    opacity: 0.18;
+  }
+}
+
+.sun-ray {
+  animation: causticSway 14s ease-in-out infinite;
+}
+
+.sun-ray-delay {
+  animation: causticSway 18s ease-in-out 4s infinite;
+}
+
+[dir="rtl"] .sun-ray {
+  animation: causticSwayRtl 14s ease-in-out infinite;
+}
+
+[dir="rtl"] .sun-ray-delay {
+  animation: causticSwayRtl 18s ease-in-out 4s infinite;
+}
+
+.bubble-float {
+  animation: bubbleRise 12s linear infinite;
+}
+
+.fish-swim {
+  animation: fishGlide 34s linear infinite;
+}
+
+.fish-swim-rtl {
+  animation: fishGlideRtl 34s linear infinite;
+}
+
+.species-float {
+  transform: translate(-50%, -50%);
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+
+.touch-beacon {
+  animation: pulseRing 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sun-ray,
+  .sun-ray-delay,
+  .bubble-float,
+  .fish-swim,
+  .fish-swim-rtl,
+  .species-float,
+  .touch-beacon {
+    animation: none !important;
+  }
+}

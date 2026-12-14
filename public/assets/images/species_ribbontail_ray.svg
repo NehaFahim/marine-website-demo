@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Blue-Spotted Ribbontail Ray gliding over sandy seabed">
+  <defs>
+    <radialGradient id="bg-ray" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#0E6C88"/>
+      <stop offset="60%" stop-color="#063146"/>
+      <stop offset="100%" stop-color="#00121E"/>
+    </radialGradient>
+    <radialGradient id="ray-disc" cx="45%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#D7BE69"/>
+      <stop offset="65%" stop-color="#9A8137"/>
+      <stop offset="100%" stop-color="#695620"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg-ray)"/>
+  <!-- Ribbontail -->
+  <path d="M225,365 C165,425 110,465 72,535" fill="none" stroke="#9A8137" stroke-width="14" stroke-linecap="round"/>
+  <path d="M225,365 C165,425 110,465 72,535" fill="none" stroke="#4FD8FF" stroke-width="4" stroke-dasharray="14 10" stroke-linecap="round"/>
+  <!-- Disc Body -->
+  <path d="M185,285 C175,180 285,135 378,175 C468,215 478,325 408,388 C332,452 195,388 185,285 Z" fill="url(#ray-disc)" stroke="#E6D58E" stroke-width="2.5" stroke-opacity="0.45"/>
+  <!-- Electric Blue Spots -->
+  <g fill="#38D8FF" stroke="#005070" stroke-width="2">
+    <circle cx="285" cy="215" r="13"/><circle cx="348" cy="208" r="11"/><circle cx="395" cy="245" r="14"/>
+    <circle cx="242" cy="268" r="12"/><circle cx="315" cy="272" r="15"/><circle cx="378" cy="308" r="12"/>
+    <circle cx="268" cy="338" r="13"/><circle cx="332" cy="362" r="11"/><circle cx="422" cy="315" r="10"/>
+  </g>
+  <!-- Eyes -->
+  <circle cx="352" cy="252" r="11" fill="#18222B" stroke="#E6D58E" stroke-width="2"/>
+  <circle cx="395" cy="285" r="11" fill="#18222B" stroke="#E6D58E" stroke-width="2"/>
+</svg>

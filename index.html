@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sharjah Marine Science Research Centre — Discover the Wonders Beneath the Waves</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Tajawal:wght@400;500;700&family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <div class="exhibition-root">
+
+    <!-- Underwater Background Layer -->
+    <div class="underwater-bg" aria-hidden="true">
+      <img src="assets/images/homepage_underwater_bg.jpg" alt="" class="underwater-bg__img">
+      <div class="underwater-bg__scrim-v"></div>
+      <div class="underwater-bg__scrim-h"></div>
+
+      <div class="sun-ray"></div>
+      <div class="sun-ray sun-ray--delay"></div>
+
+      <svg class="fish-silhouette" viewBox="0 0 120 50" fill="currentColor">
+        <path d="M95,25 C75,8 40,8 22,25 C12,18 4,12 2,14 C8,22 8,28 2,36 C4,38 12,32 22,25 C40,42 75,42 95,25 Z"></path>
+      </svg>
+
+      <div class="bubble-particle" style="left:18%;width:10px;height:10px;"></div>
+      <div class="bubble-particle" style="left:54%;width:14px;height:14px;animation-delay:3.5s;"></div>
+      <div class="bubble-particle" style="left:82%;width:8px;height:8px;animation-delay:6.5s;"></div>
+    </div>
+
+    <!-- Cinematic Transition Veil -->
+    <div id="transition-veil" class="transition-veil"></div>
+
+    <!-- Header -->
+    <header class="kiosk-header">
+      <div class="brand-group">
+        <div class="logo-pair">
+          <div class="logo-box" title="Official Institutional Logo Placeholder">
+            <span data-i18n="logoLabel">LOGO</span>
+          </div>
+          <div class="logo-box" title="Partner Institutional Logo Placeholder">
+            <span data-i18n="partnerLabel">UAE</span>
+          </div>
+        </div>
+        <div class="brand-titles">
+          <span class="brand-title-primary" data-i18n="centreTitle">Sharjah Marine Science Research Centre</span>
+          <span class="brand-title-secondary" data-i18n="centreSubtitle">مركز الشارقة لعلوم البحار والأبحاث</span>
+        </div>
+      </div>
+
+      <nav aria-label="Language selection">
+        <div class="lang-switch">
+          <button type="button" class="lang-btn is-active" data-lang-switch="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang-switch="ar" aria-pressed="false">العربية</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Exhibition Content -->
+    <main class="home-main">
+      <section class="hero-copy">
+        <div class="touch-badge">
+          <span class="touch-beacon-dot" aria-hidden="true"></span>
+          <span data-i18n="touchBadge">Touch to Explore</span>
+        </div>
+        <h1 class="hero-headline" data-i18n="heroTitle">Discover the Wonders Beneath the Waves</h1>
+        <p class="hero-subtitle" data-i18n="heroDesc">
+          Explore marine biodiversity, discover scientific research, and experience the fascinating world beneath our oceans.
+        </p>
+      </section>
+
+      <section class="portal-grid" aria-label="Main Exhibition Portals">
+        <!-- Portal 01 -->
+        <a id="portal-biodiversity" href="biodiversity.html" class="portal-card portal-card--primary">
+          <img src="assets/images/portal_biodiversity_turtle.jpg" alt="Green Sea Turtle swimming over a vibrant coral reef" class="portal-card__img">
+          <div class="portal-card__scrim"></div>
+          <div class="portal-card__top">
+            <span class="portal-pill portal-pill--secondary">
+              <span class="font-mono">01</span>
+              <span data-i18n="portal01Badge">Interactive Aquarium</span>
+            </span>
+            <span class="portal-icon-circle portal-icon-circle--lg" aria-hidden="true">◎</span>
+          </div>
+          <div class="portal-card__body">
+            <h2 class="portal-card__title" data-i18n="portal01Title">Marine Biodiversity</h2>
+            <p class="portal-card__desc" data-i18n="portal01Desc">Discover the incredible species beneath our waters.</p>
+            <span class="portal-card__cta" data-i18n="portal01Cta">Enter Underwater Window</span>
+          </div>
+        </a>
+
+        <!-- Portal 02 -->
+        <a id="portal-lab" href="#stories-from-our-lab" data-external-key="labStories" class="portal-card portal-card--secondary">
+          <img src="assets/images/portal_lab.jpg" alt="Marine scientists monitoring underwater coral nursery instruments" class="portal-card__img">
+          <div class="portal-card__scrim"></div>
+          <div class="portal-card__top">
+            <span class="portal-pill"><span class="font-mono">02</span></span>
+            <span class="portal-icon-circle" aria-hidden="true">↗</span>
+          </div>
+          <div class="portal-card__body">
+            <h2 class="portal-card__title" data-i18n="portal02Title">Stories from Our Lab</h2>
+            <p class="portal-card__desc" data-i18n="portal02Desc">Explore the science behind marine discovery.</p>
+          </div>
+        </a>
+
+        <!-- Portal 03 -->
+        <a id="portal-coral" href="#coral-story" data-external-key="coralStory" class="portal-card portal-card--secondary portal-card--tertiary">
+          <img src="assets/images/portal_coral.jpg" alt="Vibrant sunlit coral reef ecosystem in clear turquoise water" class="portal-card__img">
+          <div class="portal-card__scrim"></div>
+          <div class="portal-card__top">
+            <span class="portal-pill" style="color:var(--tertiary)"><span class="font-mono">03</span></span>
+            <span class="portal-icon-circle" style="color:var(--tertiary)" aria-hidden="true">↗</span>
+          </div>
+          <div class="portal-card__body">
+            <h2 class="portal-card__title" data-i18n="portal03Title">Coral Story</h2>
+            <p class="portal-card__desc" data-i18n="portal03Desc">Discover the remarkable world of coral ecosystems.</p>
+          </div>
+        </a>
+      </section>
+    </main>
+
+    <!-- Bottom Secondary Navigation Bar -->
+    <div class="bottom-bar">
+      <div class="bottom-actions">
+        <a href="#about-the-centre" data-external-key="aboutCentre" class="btn-pill">
+          <span data-i18n="aboutBtn">About the Centre</span>
+        </a>
+        <a href="#visitor-survey" data-external-key="survey" class="btn-pill">
+          <span data-i18n="surveyBtn">Survey</span>
+        </a>
+      </div>
+      <p class="kiosk-notice" data-i18n="kioskNotice">
+        Interactive Marine Exhibition Kiosk • Provisional Demo Content
+      </p>
+    </div>
+
+    <!-- Secondary Exhibition Modal -->
+    <dialog id="secondary-modal" class="exhibition-dialog">
+      <div style="padding:2rem;display:flex;flex-direction:column;gap:1.25rem;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem;">
+          <h2 id="secondary-modal-title" style="margin:0;font-size:28px;font-weight:700;"></h2>
+          <button id="secondary-modal-close" type="button" class="btn-pill" style="min-height:46px;padding:0.5rem 1.25rem;" data-i18n="closeLabel">Close</button>
+        </div>
+        <div id="secondary-modal-body"></div>
+      </div>
+    </dialog>
+  </div>
+
+  <script src="js/species-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

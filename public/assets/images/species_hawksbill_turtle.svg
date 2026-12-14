@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Hawksbill Sea Turtle underwater illustration">
+  <defs>
+    <radialGradient id="bg-hawksbill" cx="50%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#0D6E8A"/>
+      <stop offset="55%" stop-color="#06374E"/>
+      <stop offset="100%" stop-color="#011524"/>
+    </radialGradient>
+    <linearGradient id="shell-amber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E6A15C"/>
+      <stop offset="50%" stop-color="#9A5325"/>
+      <stop offset="100%" stop-color="#4B2511"/>
+    </linearGradient>
+    <linearGradient id="ray-hb" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#97CDF2" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#4FDBC8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg-hawksbill)"/>
+  <polygon points="120,0 240,0 320,600 170,600" fill="url(#ray-hb)"/>
+  <polygon points="330,0 440,0 520,600 400,600" fill="url(#ray-hb)"/>
+  <g opacity="0.22" fill="#4FDBC8">
+    <circle cx="140" cy="460" r="7"/><circle cx="168" cy="410" r="4"/><circle cx="465" cy="180" r="6"/>
+  </g>
+  <!-- Flippers & Head -->
+  <path d="M210,275 C135,235 90,185 110,165 C135,155 195,205 245,245 Z" fill="#8E6C47" stroke="#E8C794" stroke-width="2" stroke-opacity="0.4"/>
+  <path d="M270,385 C230,455 210,505 235,515 C260,515 295,455 310,395 Z" fill="#7D5D3B" stroke="#E8C794" stroke-width="2" stroke-opacity="0.35"/>
+  <path d="M385,220 C430,195 478,205 495,225 C485,245 452,248 430,248 C412,250 398,268 380,265 Z" fill="#9E7A50"/>
+  <circle cx="456" cy="218" r="5" fill="#081C28"/>
+  <circle cx="457" cy="216.5" r="1.8" fill="#E5F2FF"/>
+  <!-- Serrated Carapace -->
+  <path d="M170,290 C180,210 275,180 355,215 C415,242 420,335 370,390 C310,450 205,415 170,290 Z" fill="url(#shell-amber)" stroke="#F3C187" stroke-width="3" stroke-opacity="0.55"/>
+  <g fill="#512812" fill-opacity="0.58" stroke="#F4C78E" stroke-width="1.5" stroke-opacity="0.45">
+    <polygon points="240,245 295,230 335,265 315,315 255,315"/>
+    <polygon points="295,230 355,240 375,285 335,265"/>
+    <polygon points="255,315 315,315 340,365 275,375 235,345"/>
+  </g>
+  <!-- Lower Flipper -->
+  <path d="M315,315 C365,370 435,415 462,395 C470,372 415,315 355,285 Z" fill="#8C6B46" stroke="#E8C794" stroke-width="2" stroke-opacity="0.45"/>
+</svg>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marine Biodiversity — Sharjah Marine Science Research Centre</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Tajawal:wght@400;500;700&family=Source+Code+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="biodiversity">
+  <div class="exhibition-root">
+
+    <!-- Aquarium Header -->
+    <header class="bio-header">
+      <div style="display:flex;align-items:center;gap:1rem;">
+        <a href="index.html" class="btn-pill">
+          <span data-i18n="homeBtn">Home</span>
+        </a>
+        <div class="brand-titles">
+          <h1 style="margin:0;font-size:28px;font-weight:700;" data-i18n="bioTitle">Marine Biodiversity</h1>
+          <span style="font-size:15px;color:var(--secondary);" data-i18n="bioPrompt">Touch a Marine Species to Discover Its Story</span>
+        </div>
+      </div>
+
+      <div class="bio-controls">
+        <span class="progress-pill" role="status">
+          <span id="progress-text" class="font-mono">0 / 9 Species Explored</span>
+        </span>
+        <button id="reset-btn" type="button" class="btn-pill" style="min-height:52px;" data-i18n="resetBtn">Reset</button>
+        <div class="lang-switch">
+          <button type="button" class="lang-btn is-active" data-lang-switch="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang-switch="ar" aria-pressed="false">العربية</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Desktop / Tablet Interactive Underwater Aquarium Stage -->
+    <main class="aquarium-stage-wrap">
+      <div class="underwater-bg" aria-hidden="true">
+        <img src="assets/images/aquarium_reef_panorama.jpg" alt="" class="underwater-bg__img">
+        <div class="underwater-bg__scrim-v" style="opacity:0.65;"></div>
+        <div class="sun-ray" style="left:20%;"></div>
+        <div class="sun-ray sun-ray--delay" style="left:62%;"></div>
+        <div class="bubble-particle" style="left:28%;width:10px;height:10px;"></div>
+        <div class="bubble-particle" style="left:66%;width:14px;height:14px;animation-delay:4s;"></div>
+      </div>
+
+      <div class="depth-guides" aria-hidden="true">
+        <span class="depth-tag" data-i18n="depthUpper">0–10m Sunlit Reef</span>
+        <span class="depth-tag" data-i18n="depthMid">10–25m Coral Slope</span>
+        <span class="depth-tag" data-i18n="depthSeabed">25m+ Sandy Seabed</span>
+      </div>
+
+      <div id="species-stage" class="species-stage"></div>
+    </main>
+
+    <!-- Mobile Vertical Depth Journey -->
+    <main id="mobile-species-zones" class="mobile-journey"></main>
+
+    <!-- Species Information Modal -->
+    <dialog id="species-modal" class="exhibition-dialog" aria-labelledby="modal-species-name" aria-describedby="modal-species-sci modal-species-desc">
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modal-species-img" src="assets/images/portal_biodiversity_turtle.jpg" alt="">
+          <div style="position:absolute;bottom:1rem;left:1rem;right:1rem;">
+            <span class="portal-pill" data-i18n="provisionalBadge">Provisional Demonstration Content</span>
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <div>
+            <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;margin-bottom:1rem;">
+              <div>
+                <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.5rem;">
+                  <span id="modal-conservation-pill" class="portal-pill" style="background:var(--tertiary-container);color:var(--on-tertiary-container);border:none;"></span>
+                  <span id="modal-counter-pill" class="portal-pill font-mono" style="color:var(--primary);"></span>
+                </div>
+                <h2 id="modal-species-name" style="margin:0;font-size:32px;font-weight:700;"></h2>
+                <p id="modal-species-sci" class="scientific-name" dir="ltr" style="margin:4px 0 0;color:var(--secondary);font-style:italic;font-weight:600;"></p>
+              </div>
+              <button id="modal-close-btn" type="button" class="btn-pill" style="min-height:48px;width:48px;padding:0;" aria-label="Close">✕</button>
+            </div>
+
+            <p id="modal-species-desc" style="margin:0 0 1.25rem;color:var(--on-surface-variant);line-height:1.6;"></p>
+
+            <div class="fact-grid">
+              <div class="fact-card">
+                <div class="fact-card__label" data-i18n="habitatLabel">Habitat</div>
+                <p id="modal-habitat" class="fact-card__value"></p>
+              </div>
+              <div class="fact-card">
+                <div class="fact-card__label" style="color:var(--secondary);" data-i18n="dietLabel">Diet</div>
+                <p id="modal-diet" class="fact-card__value"></p>
+              </div>
+              <div class="fact-card">
+                <div class="fact-card__label" style="color:var(--tertiary);" data-i18n="conservationLabel">Conservation</div>
+                <p id="modal-conservation" class="fact-card__value"></p>
+              </div>
+              <div class="fact-card">
+                <div class="fact-card__label" data-i18n="factLabel">Interesting Fact</div>
+                <p id="modal-fact" class="fact-card__value"></p>
+              </div>
+            </div>
+          </div>
+
+          <footer class="modal-footer">
+            <button id="modal-prev-btn" type="button" class="btn-pill">
+              <span id="modal-prev-arrow" aria-hidden="true">←</span>
+              <span data-i18n="prevSpecies">Previous Species</span>
+            </button>
+            <button id="modal-next-btn" type="button" class="btn-pill" style="background:var(--primary);color:var(--on-primary);border-color:var(--primary);">
+              <span data-i18n="nextSpecies">Next Species</span>
+              <span id="modal-next-arrow" aria-hidden="true">→</span>
+            </button>
+          </footer>
+        </div>
+      </div>
+    </dialog>
+
+  </div>
+
+  <script src="js/species-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

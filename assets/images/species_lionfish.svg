@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Lionfish with striped fan spines">
+  <defs>
+    <radialGradient id="bg-lion" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#0E5A7B"/>
+      <stop offset="60%" stop-color="#06263A"/>
+      <stop offset="100%" stop-color="#00101B"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg-lion)"/>
+  <!-- Dramatic Fan Spines -->
+  <g stroke-linecap="round" stroke-width="7">
+    <line x1="295" y1="270" x2="210" y2="105" stroke="#FFB5A1"/>
+    <line x1="305" y1="265" x2="260" y2="85" stroke="#8C2626"/>
+    <line x1="315" y1="265" x2="315" y2="82" stroke="#F4ECE8"/>
+    <line x1="325" y1="270" x2="375" y2="95" stroke="#8C2626"/>
+    <line x1="335" y1="275" x2="430" y2="128" stroke="#F4ECE8"/>
+    <!-- Pectoral Fan Rays -->
+    <line x1="290" y1="315" x2="135" y2="255" stroke="#F4ECE8"/>
+    <line x1="285" y1="325" x2="115" y2="318" stroke="#8C2626"/>
+    <line x1="288" y1="335" x2="130" y2="385" stroke="#F4ECE8"/>
+    <line x1="295" y1="342" x2="170" y2="442" stroke="#8C2626"/>
+    <line x1="305" y1="345" x2="225" y2="480" stroke="#F4ECE8"/>
+  </g>
+  <!-- Body -->
+  <path d="M195,310 C225,252 365,245 430,296 C446,312 435,342 405,356 C335,382 225,365 195,310 Z" fill="#F2EBE6"/>
+  <!-- Maroon Stripes -->
+  <g fill="#7C1E1E">
+    <path d="M362,262 L386,272 L372,362 L350,362 Z"/>
+    <path d="M312,256 L336,258 L322,366 L298,365 Z"/>
+    <path d="M260,264 L284,259 L272,358 L250,352 Z"/>
+    <path d="M214,284 L234,274 L228,338 L208,325 Z"/>
+  </g>
+  <circle cx="398" cy="304" r="9" fill="#0B1924"/>
+  <circle cx="400" cy="301.5" r="3" fill="#FFFFFF"/>
+</svg>

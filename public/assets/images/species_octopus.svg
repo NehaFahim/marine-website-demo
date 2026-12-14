@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Common Octopus near rocky reef">
+  <defs>
+    <radialGradient id="bg-octo" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#115E78"/>
+      <stop offset="60%" stop-color="#06293B"/>
+      <stop offset="100%" stop-color="#00111C"/>
+    </radialGradient>
+    <linearGradient id="octo-skin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E58B73"/>
+      <stop offset="55%" stop-color="#A84A39"/>
+      <stop offset="100%" stop-color="#5E2219"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg-octo)"/>
+  <!-- Tentacles -->
+  <g fill="none" stroke="url(#octo-skin)" stroke-linecap="round">
+    <path d="M265,305 C215,355 155,345 125,395 C112,422 145,455 178,430" stroke-width="24"/>
+    <path d="M285,320 C245,390 195,435 202,485 C212,515 248,500 245,465" stroke-width="22"/>
+    <path d="M315,325 C315,400 288,465 322,505 C348,522 368,490 352,462" stroke-width="22"/>
+    <path d="M342,315 C382,380 448,395 475,445 C485,472 450,492 425,465" stroke-width="24"/>
+    <path d="M352,295 C415,310 465,285 495,322" stroke-width="20"/>
+  </g>
+  <!-- Mantle / Head -->
+  <path d="M215,215 C205,135 295,105 352,145 C402,180 398,275 348,312 C298,342 225,295 215,215 Z" fill="url(#octo-skin)" stroke="#FFB5A1" stroke-width="2.5" stroke-opacity="0.45"/>
+  <!-- Eyes -->
+  <ellipse cx="272" cy="260" rx="14" ry="11" fill="#F6DFC9"/>
+  <rect x="266" y="257" width="12" height="5" rx="2.5" fill="#160E0D"/>
+  <ellipse cx="326" cy="260" rx="14" ry="11" fill="#F6DFC9"/>
+  <rect x="320" y="257" width="12" height="5" rx="2.5" fill="#160E0D"/>
+</svg>

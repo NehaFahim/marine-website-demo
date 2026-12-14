@@ -1,0 +1,1080 @@
+/* ==========================================================================
+   Sharjah Marine Science Research Centre — Exhibition Kiosk Stylesheet
+   ========================================================================== */
+
+:root {
+  --primary: #97cdf2;
+  --on-primary: #00344b;
+  --primary-container: #0a4f6e;
+  --on-primary-container: #e4f3ff;
+  --secondary: #4fdbc8;
+  --on-secondary: #003731;
+  --secondary-container: #005048;
+  --on-secondary-container: #b4fff1;
+  --tertiary: #ffb5a1;
+  --on-tertiary: #5f1602;
+  --tertiary-container: #812f18;
+  --on-tertiary-container: #ffdbd1;
+  --surface: #001522;
+  --surface-dim: #00101b;
+  --surface-container-lowest: #00101b;
+  --surface-container-low: #061e2c;
+  --surface-container: #0a2230;
+  --surface-container-high: #162c3b;
+  --surface-container-highest: #223746;
+  --on-surface: #e5f2ff;
+  --on-surface-variant: #b3c9dc;
+  --outline: #7d93a5;
+  --outline-variant: #344959;
+  --scrim: #000a12;
+
+  --font-en: 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-ar: 'Tajawal', 'Manrope', system-ui, sans-serif;
+  --font-mono: 'Source Code Pro', monospace;
+
+  --ease-portal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-touch: cubic-bezier(0.2, 0, 0, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--font-en);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  touch-action: manipulation;
+}
+
+[dir='rtl'] body,
+[dir='rtl'] h1,
+[dir='rtl'] h2,
+[dir='rtl'] h3,
+[dir='rtl'] p:not(.scientific-name),
+[dir='rtl'] button,
+[dir='rtl'] a,
+[dir='rtl'] span:not(.font-mono) {
+  font-family: var(--font-ar);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.exhibition-root {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   Ambient Underwater Backdrop, Rays, Bubbles & Fish
+   ========================================================================== */
+
+.underwater-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.underwater-bg__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.85;
+}
+
+.underwater-bg__scrim-v {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 21, 34, 0.8),
+    rgba(0, 21, 34, 0.35),
+    rgba(0, 21, 34, 0.95)
+  );
+}
+
+.underwater-bg__scrim-h {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 21, 34, 0.85),
+    rgba(0, 21, 34, 0.3),
+    transparent
+  );
+}
+
+[dir='rtl'] .underwater-bg__scrim-h {
+  background: linear-gradient(
+    to left,
+    rgba(0, 21, 34, 0.85),
+    rgba(0, 21, 34, 0.3),
+    transparent
+  );
+}
+
+.sun-ray {
+  position: absolute;
+  top: -6rem;
+  left: 12%;
+  width: 14rem;
+  height: 120%;
+  background: linear-gradient(
+    to bottom,
+    rgba(151, 205, 242, 0.2),
+    rgba(79, 219, 200, 0.1),
+    transparent
+  );
+  animation: causticSway 14s ease-in-out infinite;
+}
+
+.sun-ray--delay {
+  left: 42%;
+  width: 18rem;
+  animation-duration: 18s;
+  animation-delay: 4s;
+}
+
+[dir='rtl'] .sun-ray {
+  left: auto;
+  right: 12%;
+  animation-name: causticSwayRtl;
+}
+
+[dir='rtl'] .sun-ray--delay {
+  left: auto;
+  right: 42%;
+}
+
+.fish-silhouette {
+  position: absolute;
+  top: 26%;
+  left: 0;
+  width: 6rem;
+  height: 3rem;
+  color: rgba(151, 205, 242, 0.3);
+  animation: fishGlide 34s linear infinite;
+}
+
+[dir='rtl'] .fish-silhouette {
+  left: auto;
+  right: 0;
+  animation-name: fishGlideRtl;
+}
+
+.bubble-particle {
+  position: absolute;
+  bottom: 3rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(151, 205, 242, 0.5);
+  background: rgba(151, 205, 242, 0.12);
+  animation: bubbleRise 12s linear infinite;
+}
+
+.transition-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: var(--surface);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 420ms var(--ease-portal);
+}
+
+.transition-veil.is-active {
+  opacity: 1;
+}
+
+/* ==========================================================================
+   Header & Language Switcher
+   ========================================================================== */
+
+.kiosk-header {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  padding: 2rem 3rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand-group {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.logo-pair {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.logo-box {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 20px;
+  background: var(--surface-container-low);
+  border: 1px solid var(--outline-variant);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--on-surface-variant);
+  font-size: 11px;
+  font-weight: 700;
+  gap: 2px;
+}
+
+.brand-titles {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brand-title-primary {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 32px;
+  color: var(--on-surface);
+}
+
+.brand-title-secondary {
+  font-size: 16px;
+  line-height: 24px;
+  color: var(--on-surface-variant);
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px;
+  border-radius: 9999px;
+  background: var(--surface-container-low);
+  border: 1px solid var(--outline-variant);
+}
+
+.lang-btn {
+  min-height: 48px;
+  padding: 0.5rem 1.5rem;
+  border-radius: 9999px;
+  border: none;
+  background: transparent;
+  color: var(--on-surface);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, transform 120ms var(--ease-touch);
+}
+
+.lang-btn:active {
+  transform: scale(0.95);
+}
+
+.lang-btn.is-active {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+/* ==========================================================================
+   Homepage Hero & Three Portals
+   ========================================================================== */
+
+.home-main {
+  position: relative;
+  z-index: 20;
+  flex: 1;
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  padding: 1rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5rem;
+}
+
+.hero-copy {
+  max-width: 48rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.touch-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  background: var(--surface-container-low);
+  border: 1px solid rgba(79, 219, 200, 0.4);
+  color: var(--secondary);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.touch-beacon-dot {
+  position: relative;
+  display: inline-flex;
+  width: 12px;
+  height: 12px;
+}
+
+.touch-beacon-dot::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: var(--secondary);
+  animation: pulseRing 2.6s ease-in-out infinite;
+}
+
+.touch-beacon-dot::after {
+  content: '';
+  position: relative;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  background: var(--secondary);
+}
+
+.hero-headline {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 64px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--on-surface);
+  text-wrap: balance;
+}
+
+[dir='rtl'] .hero-headline {
+  letter-spacing: 0;
+  line-height: 1.24;
+}
+
+.hero-subtitle {
+  margin: 0;
+  font-size: clamp(16px, 1.3vw, 20px);
+  line-height: 1.55;
+  color: var(--on-surface-variant);
+  max-width: 42rem;
+}
+
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.portal-card {
+  position: relative;
+  min-height: 420px;
+  border-radius: 32px;
+  overflow: hidden;
+  background: var(--surface-container);
+  border: 1px solid var(--outline-variant);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2rem;
+  text-decoration: none;
+  text-align: start;
+  color: var(--on-surface);
+  cursor: pointer;
+  transition: transform 420ms var(--ease-portal), border-color 200ms ease;
+}
+
+.portal-card:active {
+  transform: scale(0.98);
+}
+
+.portal-card--primary {
+  grid-column: span 6;
+  border: 2px solid rgba(79, 219, 200, 0.72);
+}
+
+.portal-card--secondary {
+  grid-column: span 3;
+}
+
+.portal-card--secondary:hover {
+  border-color: var(--primary);
+}
+
+.portal-card--tertiary:hover {
+  border-color: var(--tertiary);
+}
+
+.portal-card__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms var(--ease-portal);
+}
+
+.portal-card:hover .portal-card__img {
+  transform: scale(1.05);
+}
+
+.portal-card__scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    var(--surface) 0%,
+    rgba(0, 21, 34, 0.6) 55%,
+    transparent 100%
+  );
+}
+
+.portal-card__top {
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+  right: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  z-index: 2;
+}
+
+.portal-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 1rem;
+  border-radius: 9999px;
+  background: rgba(6, 30, 44, 0.92);
+  border: 1px solid var(--outline-variant);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.portal-pill--secondary {
+  border-color: rgba(79, 219, 200, 0.5);
+  color: var(--secondary);
+}
+
+.portal-icon-circle {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-container-high);
+  border: 1px solid var(--outline-variant);
+  color: var(--primary);
+}
+
+.portal-icon-circle--lg {
+  width: 3.5rem;
+  height: 3.5rem;
+  background: var(--secondary);
+  border-color: var(--secondary);
+  color: var(--on-secondary);
+}
+
+.portal-card__body {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.portal-card__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.portal-card--primary .portal-card__title {
+  font-size: 36px;
+}
+
+.portal-card__desc {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--on-surface-variant);
+}
+
+.portal-card__cta {
+  margin-top: 0.75rem;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 9999px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Bottom Bar
+   ========================================================================== */
+
+.bottom-bar {
+  position: relative;
+  z-index: 20;
+  width: 100%;
+  padding: 0.5rem 3rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.bottom-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 54px;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  background: var(--surface-container-high);
+  color: var(--on-surface);
+  border: 1px solid var(--outline-variant);
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: border-color 150ms ease, transform 120ms var(--ease-touch);
+}
+
+.btn-pill:hover {
+  border-color: var(--primary);
+}
+
+.btn-pill:active {
+  transform: scale(0.95);
+}
+
+.kiosk-notice {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--on-surface-variant);
+}
+
+/* ==========================================================================
+   Biodiversity Aquarium Stage (Desktop/Tablet) & Depth Journey (Mobile)
+   ========================================================================== */
+
+.bio-header {
+  position: relative;
+  z-index: 30;
+  width: 100%;
+  padding: 1.25rem 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: linear-gradient(
+    to bottom,
+    var(--surface) 0%,
+    rgba(0, 21, 34, 0.85) 75%,
+    transparent 100%
+  );
+}
+
+.bio-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.progress-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 52px;
+  padding: 0.6rem 1.25rem;
+  border-radius: 9999px;
+  background: var(--surface-container-high);
+  color: var(--secondary);
+  border: 1px solid rgba(79, 219, 200, 0.45);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.aquarium-stage-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 780px;
+  overflow: hidden;
+}
+
+.depth-guides {
+  position: absolute;
+  left: 1.5rem;
+  top: 16%;
+  bottom: 12%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 10;
+}
+
+[dir='rtl'] .depth-guides {
+  left: auto;
+  right: 1.5rem;
+}
+
+.depth-tag {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 9999px;
+  background: rgba(0, 16, 27, 0.78);
+  border: 1px solid rgba(52, 73, 89, 0.65);
+  color: var(--on-surface-variant);
+}
+
+.species-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 780px;
+  z-index: 20;
+}
+
+.species-hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  border-radius: 24px;
+  background: transparent;
+  border: none;
+  color: var(--on-surface);
+  cursor: pointer;
+  animation: gentleFloat 6s ease-in-out infinite;
+}
+
+.species-avatar-wrap {
+  position: relative;
+}
+
+.species-beacon {
+  position: absolute;
+  inset: -8px;
+  border-radius: 9999px;
+  border: 2px solid rgba(79, 219, 200, 0.6);
+  pointer-events: none;
+  animation: pulseRing 2.4s ease-in-out infinite;
+}
+
+.species-ring {
+  position: relative;
+  width: 136px;
+  height: 136px;
+  border-radius: 9999px;
+  overflow: hidden;
+  border: 2px solid rgba(79, 219, 200, 0.85);
+  background: var(--surface-container);
+  box-shadow: 0 12px 30px rgba(0, 10, 18, 0.55);
+}
+
+.species-hotspot.is-explored .species-ring {
+  border-color: var(--primary);
+}
+
+.species-ring img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 420ms var(--ease-portal);
+}
+
+.species-hotspot:hover .species-ring img {
+  transform: scale(1.06);
+}
+
+.species-check {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  background: var(--primary);
+  color: var(--on-primary);
+  border: 2px solid var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+[dir='rtl'] .species-check {
+  right: auto;
+  left: -4px;
+}
+
+.species-label-pill {
+  padding: 0.35rem 1rem;
+  border-radius: 9999px;
+  background: rgba(6, 30, 44, 0.95);
+  border: 1px solid var(--outline-variant);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Mobile Vertical Journey */
+.mobile-journey {
+  display: none;
+  position: relative;
+  flex: 1;
+  padding: 1.25rem 1rem 2rem;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.mobile-zone-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.mobile-species-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-radius: 24px;
+  background: rgba(6, 30, 44, 0.92);
+  border: 1px solid var(--outline-variant);
+  color: var(--on-surface);
+  cursor: pointer;
+}
+
+.mobile-species-card--wide {
+  grid-column: span 2;
+  flex-direction: row;
+  text-align: start;
+  gap: 1rem;
+}
+
+.mobile-species-card.is-explored {
+  border-color: var(--primary);
+}
+
+.mobile-species-thumb {
+  width: 88px;
+  height: 88px;
+  border-radius: 9999px;
+  object-fit: cover;
+  border: 2px solid rgba(79, 219, 200, 0.75);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Modals (Species Modal & Secondary Exhibition Modals)
+   ========================================================================== */
+
+dialog.exhibition-dialog {
+  width: min(92vw, 1120px);
+  max-height: 92vh;
+  margin: auto;
+  padding: 0;
+  border-radius: 32px;
+  background: var(--surface-container-low);
+  color: var(--on-surface);
+  border: 1px solid rgba(151, 205, 242, 0.45);
+  box-shadow: 0 28px 80px rgba(0, 10, 18, 0.75);
+  overflow-y: auto;
+}
+
+dialog.exhibition-dialog::backdrop {
+  background: rgba(0, 10, 18, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.modal-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+
+.modal-media {
+  position: relative;
+  grid-column: span 5;
+  min-height: 540px;
+  background: var(--surface-container-lowest);
+}
+
+.modal-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.modal-body {
+  grid-column: span 7;
+  padding: 2rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.fact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.fact-card {
+  padding: 1rem;
+  border-radius: 20px;
+  background: var(--surface-container);
+  border: 1px solid var(--outline-variant);
+}
+
+.fact-card__label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 0.3rem;
+}
+
+.fact-card__value {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--on-surface);
+}
+
+.modal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--outline-variant);
+}
+
+/* ==========================================================================
+   Animations & Responsive Breakpoints
+   ========================================================================== */
+
+@keyframes causticSway {
+  0%, 100% {
+    transform: translateX(-2%) skewX(-8deg);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translateX(3%) skewX(-4deg);
+    opacity: 0.36;
+  }
+}
+
+@keyframes causticSwayRtl {
+  0%, 100% {
+    transform: translateX(2%) skewX(8deg);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translateX(-3%) skewX(4deg);
+    opacity: 0.36;
+  }
+}
+
+@keyframes bubbleRise {
+  0% {
+    transform: translateY(0) scale(0.9);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.45;
+  }
+  80% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(-420px) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes fishGlide {
+  0% {
+    transform: translateX(-120px) translateY(0);
+    opacity: 0;
+  }
+  15%, 85% {
+    opacity: 0.28;
+  }
+  100% {
+    transform: translateX(1980px) translateY(-28px);
+    opacity: 0;
+  }
+}
+
+@keyframes fishGlideRtl {
+  0% {
+    transform: translateX(120px) translateY(0) scaleX(-1);
+    opacity: 0;
+  }
+  15%, 85% {
+    opacity: 0.28;
+  }
+  100% {
+    transform: translateX(-1980px) translateY(-28px) scaleX(-1);
+    opacity: 0;
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translate(-50%, -50%) translateY(0);
+  }
+  50% {
+    transform: translate(-50%, -50%) translateY(-8px);
+  }
+}
+
+@keyframes pulseRing {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.18;
+  }
+}
+
+@media (max-width: 1024px) {
+  .kiosk-header,
+  .home-main,
+  .bottom-bar,
+  .bio-header {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .portal-card--primary {
+    grid-column: span 12;
+    min-height: 290px;
+  }
+
+  .portal-card--secondary {
+    grid-column: span 6;
+    min-height: 240px;
+  }
+
+  .modal-media {
+    grid-column: span 12;
+    min-height: 280px;
+    max-height: 340px;
+  }
+
+  .modal-body {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 767px) {
+  .kiosk-header,
+  .home-main,
+  .bottom-bar {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .portal-card--primary,
+  .portal-card--secondary {
+    grid-column: span 12;
+    min-height: 170px;
+    padding: 1.25rem;
+  }
+
+  .aquarium-stage-wrap {
+    display: none;
+  }
+
+  .mobile-journey {
+    display: flex;
+  }
+
+  .fact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kiosk-notice,
+  .depth-guides {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sun-ray,
+  .sun-ray-delay,
+  .fish-silhouette,
+  .bubble-particle,
+  .species-hotspot,
+  .species-beacon,
+  .touch-beacon-dot::before {
+    animation: none !important;
+  }
+}

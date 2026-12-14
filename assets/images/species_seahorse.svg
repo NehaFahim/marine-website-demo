@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Seahorse anchored to seagrass">
+  <defs>
+    <radialGradient id="bg-seahorse" cx="50%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#0E6B7B"/>
+      <stop offset="60%" stop-color="#062E3E"/>
+      <stop offset="100%" stop-color="#01121D"/>
+    </radialGradient>
+    <linearGradient id="gold-sh" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="55%" stop-color="#E5A238"/>
+      <stop offset="100%" stop-color="#9A5C18"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg-seahorse)"/>
+  <!-- Seagrass Blades -->
+  <path d="M250,600 C245,460 278,340 245,160" fill="none" stroke="#4FDBC8" stroke-opacity="0.32" stroke-width="18" stroke-linecap="round"/>
+  <path d="M340,600 C365,450 325,310 365,120" fill="none" stroke="#2CA392" stroke-opacity="0.28" stroke-width="14" stroke-linecap="round"/>
+  <!-- Dorsal Fin -->
+  <path d="M270,275 C225,268 220,322 268,332 Z" fill="#FFE79C" fill-opacity="0.65" stroke="#F8D272" stroke-width="2"/>
+  <!-- Seahorse Silhouette -->
+  <path d="M300,132 C312,115 335,125 335,148 C358,154 395,160 402,174 C398,186 362,182 340,188 C332,215 352,250 356,288 C360,335 322,368 310,412 C302,445 316,472 292,482 C268,490 250,468 265,448 C275,436 290,450 282,460 C272,462 278,472 288,468 C295,462 286,435 288,405 C292,365 268,330 268,285 C268,242 292,205 288,165 C286,148 292,140 300,132 Z" fill="url(#gold-sh)" stroke="#FFF0B8" stroke-width="3" stroke-opacity="0.6"/>
+  <!-- Bony Rings -->
+  <g stroke="#804910" stroke-width="2.5" stroke-opacity="0.45" fill="none">
+    <path d="M282,255 Q318,262 350,254"/>
+    <path d="M274,285 Q318,295 356,284"/>
+    <path d="M276,315 Q315,326 352,315"/>
+    <path d="M285,345 Q312,354 338,345"/>
+    <path d="M290,375 Q308,382 325,375"/>
+  </g>
+  <circle cx="322" cy="158" r="6" fill="#091C26"/>
+  <circle cx="324" cy="156" r="2" fill="#FFFFFF"/>
+</svg>
